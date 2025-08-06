@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Conversor de Áudio para MP3</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      padding: 2rem;
+      background-color: #f0f0f0;
+      text-align: center;
+    }
+    input, select, button {
+      margin: 1rem;
+      padding: 0.5rem;
+      font-size: 1rem;
+    }
+  </style>
+</head>
+<body>
+  <h1>Conversor de Áudio para MP3</h1>
+  <input type="file" id="audioInput" accept="audio/*" />
+  <br />
+  <label for="bitrate">Taxa de bits (bitrate):</label>
+  <select id="bitrate">
+    <option value="128k">128 kbps</option>
+    <option value="256k">256 kbps</option>
+  </select>
+  <br />
+  <button id="convertButton">Converter para MP3</button>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
